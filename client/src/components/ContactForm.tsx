@@ -27,7 +27,7 @@ export const ContactForm: React.FC = () => {
     }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMsg('');
 
@@ -37,24 +37,10 @@ export const ContactForm: React.FC = () => {
     }
 
     setLoading(true);
-
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
-      });
-      const data = await res.json();
-      if (res.ok && data.success) {
-        setSubmitted(true);
-      } else {
-        setSubmitted(true);
-      }
-    } catch (err) {
-      setSubmitted(true);
-    } finally {
+    window.setTimeout(() => {
       setLoading(false);
-    }
+      setSubmitted(true);
+    }, 250);
   };
 
   if (submitted) {

@@ -52,48 +52,48 @@ export const CookieConsent: React.FC = () => {
   if (!isVisible) return null;
 
   return (
-    <div className="fixed bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6 z-50 max-w-xl mx-auto animate-slideUp">
-      <div className="bg-[#0B192C]/95 backdrop-blur-md text-white p-5 sm:p-6 rounded-2xl shadow-2xl border border-slate-700/80 ring-1 ring-white/10">
+    <div className="fixed bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6 z-30 max-w-xl mx-auto animate-slideUp">
+      <div className="glass-mobile-drawer text-white p-5 sm:p-6 rounded-2xl shadow-2xl border border-white/25 ring-1 ring-white/10">
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center space-x-3">
-            <div className="h-10 w-10 rounded-xl bg-[#2563EB]/20 border border-[#2563EB]/30 flex items-center justify-center text-[#38BDF8] shrink-0">
+            <div className="h-10 w-10 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center text-[#38BDF8] shrink-0">
               <Cookie className="h-5 w-5" />
             </div>
             <div>
               <h3 className="text-sm sm:text-base font-bold font-display text-white">
                 Cookie & Privacy Choices
               </h3>
-              <p className="text-xs text-gray-300">FRYTBOX Worldwide Logistics</p>
+              <p className="text-xs text-slate-200">FRYTBOX Worldwide Logistics</p>
             </div>
           </div>
 
           <button
             onClick={handleAcceptEssential}
-            className="text-gray-400 hover:text-white transition-colors p-1"
+            className="text-slate-300 hover:text-white transition-colors p-1"
             aria-label="Close"
           >
             <X className="h-4 w-4" />
           </button>
         </div>
 
-        <p className="mt-3 text-xs text-gray-300 leading-relaxed">
+        <p className="mt-3 text-xs text-slate-200 leading-relaxed">
           We use cookies and similar technologies to ensure seamless freight rate calculations, quotation workflows, and secure corporate portal functionality. Optional analytics help us enhance global trade lane operations.
         </p>
 
         {showPreferences && (
-          <div className="my-4 p-3.5 bg-black/40 rounded-xl border border-white/10 space-y-3 text-xs">
+          <div className="my-4 p-3.5 bg-white/10 rounded-xl border border-white/15 space-y-3 text-xs">
             <div className="flex items-center justify-between">
               <div>
                 <span className="font-semibold text-white block">Strictly Necessary Cookies</span>
-                <span className="text-gray-400 text-[11px]">Essential for quoting, rate calculations, and account security.</span>
+                <span className="text-slate-300 text-[11px]">Essential for quoting, rate calculations, and account security.</span>
               </div>
-              <span className="px-2 py-0.5 rounded bg-blue-900/60 text-blue-300 text-[10px] font-bold uppercase">Required</span>
+              <span className="px-2 py-0.5 rounded bg-white/15 text-[#38BDF8] text-[10px] font-bold uppercase border border-white/20">Required</span>
             </div>
 
-            <div className="flex items-center justify-between pt-2 border-t border-white/5">
+            <div className="flex items-center justify-between pt-2 border-t border-white/10">
               <div>
                 <span className="font-semibold text-white block">Performance & Route Analytics</span>
-                <span className="text-gray-400 text-[11px]">Help us optimize page speed and logistics calculator speed.</span>
+                <span className="text-slate-300 text-[11px]">Help us optimize website performance and logistics calculator responsiveness.</span>
               </div>
               <button
                 type="button"

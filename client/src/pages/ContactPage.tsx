@@ -5,44 +5,45 @@ import { COMPANY_PROFILE } from '../data/companyData';
 
 export const ContactPage: React.FC = () => {
   return (
-    <div className="bg-gray-50 pt-24 min-h-screen">
+    <div className="bg-[#F8FAFC] pt-16 sm:pt-20 min-h-screen">
       {/* Header */}
-      <section className="bg-[#0B192C] text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="bg-frytbox-gradient text-white py-12 sm:py-16 border-b border-white/10 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.16),transparent_55%)] pointer-events-none" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#38BDF8] bg-blue-900/40 px-3.5 py-1.5 rounded-full border border-blue-700/30">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#38BDF8] bg-[#2563EB]/15 px-3.5 py-1.5 rounded-full border border-[#3B82F6]/30 inline-block">
               Global Support & Inquiries
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mt-3 font-display text-white">
-              Contact FRYTBOX Worldwide
+              Contact FRYTBOX <span className="text-[#38BDF8]">Worldwide</span>
             </h1>
-            <p className="mt-4 text-sm sm:text-base text-gray-300 leading-relaxed font-normal">
-              We come up with the right integrated logistics solution for every requirement across the globe. Get in touch with our team at the Bengaluru Global Corporate Office.
+            <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
+              We deliver tailored, integrated logistics solutions for every global shipping requirement. Connect with our team at the Bengaluru Global Corporate Office.
             </p>
           </div>
         </div>
       </section>
 
       {/* Main Grid */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Contact Details & Office Card */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white p-6 sm:p-8 rounded-2xl border border-gray-200 shadow-sm space-y-6">
+            <div className="card-hover-pro bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-[#2563EB]">
                   Corporate Headquarters
                 </span>
-                <h3 className="text-xl font-bold text-[#081426] mt-1 font-display">
+                <h3 className="text-xl font-bold text-[#050608] mt-1 font-display">
                   {COMPANY_PROFILE.legalName}
                 </h3>
               </div>
 
-              <div className="space-y-4 text-xs sm:text-sm text-gray-700">
+              <div className="space-y-4 text-xs sm:text-sm text-slate-700">
                 <div className="flex items-start space-x-3">
                   <MapPin className="h-5 w-5 text-[#2563EB] shrink-0 mt-0.5" />
                   <div>
-                    <strong className="block text-gray-900 font-semibold mb-0.5">Address:</strong>
+                    <strong className="block text-[#050608] font-semibold mb-0.5">Address:</strong>
                     <span>{COMPANY_PROFILE.headquarters.address}</span>
                   </div>
                 </div>
@@ -50,7 +51,7 @@ export const ContactPage: React.FC = () => {
                 <div className="flex items-center space-x-3">
                   <Mail className="h-5 w-5 text-[#2563EB] shrink-0" />
                   <div>
-                    <strong className="block text-gray-900 font-semibold mb-0.5">Corporate Email:</strong>
+                    <strong className="block text-[#050608] font-semibold mb-0.5">Corporate Email:</strong>
                     <a
                       href={`mailto:${COMPANY_PROFILE.headquarters.email}`}
                       className="text-[#2563EB] hover:underline font-medium"
@@ -63,10 +64,10 @@ export const ContactPage: React.FC = () => {
                 <div className="flex items-center space-x-3">
                   <Phone className="h-5 w-5 text-[#2563EB] shrink-0" />
                   <div>
-                    <strong className="block text-gray-900 font-semibold mb-0.5">Customer Support:</strong>
+                    <strong className="block text-[#050608] font-semibold mb-0.5">Customer Support:</strong>
                     <a
                       href={`tel:${COMPANY_PROFILE.headquarters.phone}`}
-                      className="hover:underline font-medium text-gray-900"
+                      className="hover:underline font-medium text-[#050608]"
                     >
                       {COMPANY_PROFILE.headquarters.phone}
                     </a>
@@ -74,22 +75,22 @@ export const ContactPage: React.FC = () => {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <Clock className="h-5 w-5 text-gray-500 shrink-0" />
+                  <Clock className="h-5 w-5 text-slate-500 shrink-0" />
                   <div>
-                    <strong className="block text-gray-900 font-semibold mb-0.5">Working Hours:</strong>
+                    <strong className="block text-[#050608] font-semibold mb-0.5">Working Hours:</strong>
                     <span>{COMPANY_PROFILE.headquarters.workingHours}</span>
                   </div>
                 </div>
               </div>
 
               {/* Map embed / visual container */}
-              <div className="rounded-xl overflow-hidden border border-gray-200 bg-gray-100 h-44 relative flex items-center justify-center text-center p-4">
+              <div className="rounded-xl overflow-hidden border border-slate-200 bg-slate-100 h-44 relative flex items-center justify-center text-center p-4">
                 <div className="space-y-1">
                   <Building2 className="h-8 w-8 text-[#2563EB] mx-auto" />
-                  <div className="text-xs font-bold text-[#081426]">
+                  <div className="text-xs font-bold text-[#050608]">
                     FRYTBOX Corporate Office
                   </div>
-                  <div className="text-[11px] text-gray-500">
+                  <div className="text-[11px] text-slate-500">
                     HRBR Layout 1st Block, Banaswadi, Bengaluru
                   </div>
                   <a

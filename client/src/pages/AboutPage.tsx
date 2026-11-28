@@ -1,22 +1,12 @@
 import React, { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ShieldCheck,
   CheckCircle2,
-  Globe,
   Film,
   Play,
   Pause,
   Volume2,
   VolumeX,
-  Maximize2,
-  MapPin,
-  Mail,
-  Phone,
-  ArrowRight,
-  TrendingUp,
-  Cpu,
-  Award,
 } from 'lucide-react';
 import { COMPANY_PROFILE } from '../data/companyData';
 
@@ -43,57 +33,58 @@ export const AboutPage: React.FC = () => {
   };
 
   return (
-    <div className="bg-white pt-24">
+    <div className="bg-white pt-16 sm:pt-20">
       {/* Page Header */}
-      <section className="bg-[#0B192C] text-white py-20 relative overflow-hidden">
+      <section className="bg-frytbox-gradient text-white py-14 sm:py-20 relative overflow-hidden border-b border-white/10">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.16),transparent_55%)] pointer-events-none" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#38BDF8] bg-blue-900/40 px-3.5 py-1.5 rounded-full border border-blue-700/30">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#38BDF8] bg-[#2563EB]/15 px-3.5 py-1.5 rounded-full border border-[#3B82F6]/30 inline-block">
               Corporate Overview & Profile
             </span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mt-4 font-display text-white">
-              About FRYTBOX Worldwide
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mt-4 font-display text-white">
+              About FRYTBOX <span className="text-[#38BDF8]">Worldwide</span>
             </h1>
-            <p className="mt-5 text-base sm:text-lg text-gray-200 leading-relaxed font-normal">
-              Simplifying global trade for your business — moving goods however big or small with reliability, speed, and precision.
+            <p className="mt-4 sm:mt-5 text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed font-normal">
+              Simplifying global trade for your business by moving goods—large or small—with reliability, speed, and precision.
             </p>
           </div>
         </div>
       </section>
 
       {/* Core Presentation Story */}
-      <section className="py-20 bg-white text-[#0F172A]">
+      <section className="py-12 sm:py-20 bg-white text-[#090D16]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
               <span className="text-xs font-bold uppercase tracking-wider text-[#2563EB]">
                 Our Mission & Values
               </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#081426] font-display">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#050608] font-display">
                 Our Values Guide How We Deliver
               </h2>
-              <p className="text-base text-gray-700 leading-relaxed">
-                At <strong>FRYTBOX WORLDWIDE LOGISTICS PRIVATE LIMITED</strong>, we are here to help simplify global trade for your business, moving your goods — however big or small — to the places they need to be. We partner with you, listen to your needs, and take action, connecting and collaborating with our network and partners across the whole journey, so you can focus on running your business with successful deliveries.
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                At <strong>FRYTBOX WORLDWIDE LOGISTICS PRIVATE LIMITED</strong>, we simplify global trade for your business by moving your goods—large or small—to where they need to be. We partner with you, listen to your requirements, and collaborate across our global network at every stage of the journey, allowing you to focus on growing your business.
               </p>
-              <p className="text-base text-gray-700 leading-relaxed">
-                With flexibility, transparency, and on-ground expertise anywhere you need it, FRYTBOX Freight Forwarding is the better way to get your goods from <strong>factory floor to customer door — across countries</strong>. Built on our comprehensive network of freight forwarding, international transportations, and deep logistics experience, we accelerate trade to help you grow.
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                With flexibility, transparency, and on-ground expertise wherever you need it, FRYTBOX Freight Forwarding is the better way to move your goods from <strong>factory floor to customer door across global markets</strong>. Built on our comprehensive freight forwarding network, international transportation capabilities, and deep logistics expertise, we accelerate trade to help you grow.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                <div className="p-4 bg-blue-50/50 rounded-xl border border-blue-100">
-                  <div className="text-sm font-bold text-[#081426] mb-1">
+                <div className="card-hover-pro p-4 bg-slate-50 rounded-xl border border-slate-200">
+                  <div className="text-sm font-bold text-[#050608] mb-1">
                     Transparent Pricing
                   </div>
-                  <div className="text-xs text-gray-600">
+                  <div className="text-xs text-slate-600">
                     No hidden terminal surcharges or unexpected detention costs.
                   </div>
                 </div>
-                <div className="p-4 bg-blue-50/50 rounded-xl border border-blue-100">
-                  <div className="text-sm font-bold text-[#081426] mb-1">
+                <div className="card-hover-pro p-4 bg-slate-50 rounded-xl border border-slate-200">
+                  <div className="text-sm font-bold text-[#050608] mb-1">
                     ICEGATE Synchronized
                   </div>
-                  <div className="text-xs text-gray-600">
-                    Direct automated customs filings and regulatory verification.
+                  <div className="text-xs text-slate-600">
+                    Direct automated Customs filings and regulatory verification.
                   </div>
                 </div>
               </div>
@@ -101,16 +92,16 @@ export const AboutPage: React.FC = () => {
 
             {/* Video Player */}
             <div className="lg:col-span-5">
-              <div className="bg-[#0B192C] p-5 rounded-2xl shadow-xl border border-slate-800 text-white">
+              <div className="bg-frytbox-gradient p-5 rounded-2xl shadow-xl border border-white/10 text-white">
                 <div className="flex items-center justify-between mb-3">
                   <div className="flex items-center space-x-2">
                     <Film className="h-4 w-4 text-[#38BDF8]" />
-                    <span className="text-xs font-semibold text-gray-200">Company Overview</span>
+                    <span className="text-xs font-semibold text-slate-100">Company Overview</span>
                   </div>
-                  <span className="text-[11px] text-gray-400">Frytbox11.mp4</span>
+                  <span className="text-[11px] text-slate-400">Corporate Film</span>
                 </div>
 
-                <div className="relative rounded-xl overflow-hidden aspect-video bg-black group">
+                <div className="relative rounded-xl overflow-hidden aspect-video bg-[#050608] group">
                   <video
                     ref={videoRef}
                     src={`${import.meta.env.BASE_URL}videos/Frytbox11.mp4`}
@@ -123,7 +114,7 @@ export const AboutPage: React.FC = () => {
                   {!isPlaying && (
                     <div
                       onClick={togglePlay}
-                      className="absolute inset-0 bg-black/40 flex items-center justify-center cursor-pointer"
+                      className="absolute inset-0 bg-black/45 flex items-center justify-center cursor-pointer"
                     >
                       <div className="h-14 w-14 rounded-full bg-[#2563EB] text-white flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform">
                         <Play className="h-6 w-6 ml-0.5" />
@@ -131,7 +122,7 @@ export const AboutPage: React.FC = () => {
                     </div>
                   )}
 
-                  <div className="absolute bottom-2 right-2 flex items-center space-x-1.5 bg-black/60 px-2.5 py-1 rounded-md text-xs">
+                  <div className="absolute bottom-2 right-2 flex items-center space-x-1.5 bg-black/75 backdrop-blur-md px-2.5 py-1 rounded-md text-xs border border-white/15">
                     <button onClick={togglePlay} className="p-1 hover:text-[#38BDF8]">
                       {isPlaying ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
                     </button>
@@ -141,8 +132,8 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="mt-4 text-xs text-gray-300 leading-relaxed">
-                  FRYTBOX connects international factory floors to customer doors with seamless air, sea, and land logistics.
+                <div className="mt-4 text-xs text-slate-300 leading-relaxed">
+                  FRYTBOX connects international Factory Floors to Customer Doors with seamless Air, Sea, and Land Logistics.
                 </div>
               </div>
             </div>
@@ -151,65 +142,65 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* IT System Real-Time Visibility */}
-      <section className="py-20 bg-[#F8FAFC] border-t border-gray-100">
+      <section className="py-12 sm:py-20 bg-[#F8FAFC] border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-[#2563EB]">
                 Technology & Infrastructure
               </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#081426] mt-2 font-display">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#050608] mt-2 font-display">
                 Digital Systems & Milestone Visibility
               </h2>
-              <p className="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed">
+              <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
                 We use modern digital tools for freight forwarding, providing complete shipment visibility, automated alerts, and predictable scheduling.
               </p>
 
               <div className="mt-6 space-y-3">
                 <div className="flex items-start space-x-3">
                   <CheckCircle2 className="h-5 w-5 text-[#2563EB] shrink-0 mt-0.5" />
-                  <span className="text-sm text-gray-700">
-                    <strong>Smart Visibility:</strong> Automated alerts for customs clearance status, port berthing, transshipment, and inland haulage.
+                  <span className="text-sm text-slate-700">
+                    <strong>Smart Visibility:</strong> Automated alerts for Customs Clearance status, Port Berthing, Transshipment, and Inland Haulage.
                   </span>
                 </div>
                 <div className="flex items-start space-x-3">
                   <CheckCircle2 className="h-5 w-5 text-[#2563EB] shrink-0 mt-0.5" />
-                  <span className="text-sm text-gray-700">
+                  <span className="text-sm text-slate-700">
                     <strong>Warehouse Management Systems (WMS):</strong> Real-time SKU inventory visibility, FTWZ integration, and barcoded order fulfillment.
                   </span>
                 </div>
                 <div className="flex items-start space-x-3">
                   <CheckCircle2 className="h-5 w-5 text-[#2563EB] shrink-0 mt-0.5" />
-                  <span className="text-sm text-gray-700">
-                    <strong>Direct ICEGATE EDI Connectivity:</strong> Pre-clearance customs filing with zero document lag.
+                  <span className="text-sm text-slate-700">
+                    <strong>Direct ICEGATE EDI Connectivity:</strong> Pre-clearance Customs filing with zero document lag.
                   </span>
                 </div>
               </div>
             </div>
 
-            <div className="bg-[#0B192C] p-8 rounded-2xl text-white shadow-xl">
+            <div className="bg-frytbox-gradient p-6 sm:p-8 rounded-2xl text-white shadow-xl border border-white/10">
               <h3 className="text-xl font-bold font-display mb-4 text-white">
                 Corporate Headquarters & Regulatory Standing
               </h3>
-              <div className="space-y-3 text-xs text-gray-300">
-                <div className="p-3 bg-white/5 rounded-xl border border-white/10">
+              <div className="space-y-3 text-xs text-slate-200">
+                <div className="p-3 bg-white/[0.06] rounded-xl border border-white/10">
                   <strong className="text-white block mb-0.5">Corporate Entity</strong>
-                  FRYTBOX WORLDWIDE LOGISTICS PRIVATE LIMITED
+                  {COMPANY_PROFILE.legalName}
                 </div>
-                <div className="p-3 bg-white/5 rounded-xl border border-white/10">
+                <div className="p-3 bg-white/[0.06] rounded-xl border border-white/10">
                   <strong className="text-white block mb-0.5">Global Corporate Office</strong>
-                  No 5AC, 961, 2nd Floor, HRBR Layout 1st Block, Bank Avenue Colony, Banaswadi, Bengaluru, Karnataka 560043, India
+                  {COMPANY_PROFILE.headquarters.address}
                 </div>
-                <div className="p-3 bg-white/5 rounded-xl border border-white/10">
+                <div className="p-3 bg-white/[0.06] rounded-xl border border-white/10">
                   <strong className="text-white block mb-0.5">Corporate Email & Web</strong>
                   info@frytbox.com • www.frytbox.com
                 </div>
               </div>
 
-              <div className="mt-6 flex gap-3">
+              <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   to="/quote"
-                  className="px-5 py-2.5 bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-xs font-semibold rounded-lg transition-colors"
+                  className="px-5 py-2.5 bg-[#2563EB] hover:bg-[#3B82F6] text-white text-xs font-semibold rounded-lg transition-colors"
                 >
                   Request a Quote
                 </Link>

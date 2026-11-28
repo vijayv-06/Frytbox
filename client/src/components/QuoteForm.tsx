@@ -161,10 +161,10 @@ FRYTBOX Worldwide Logistics (www.frytbox.com)`;
         </div>
 
         <div className="inline-block bg-blue-50 text-[#2563EB] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-2">
-          Quotation Prepared for Mailing
+          Quotation Ready to Send
         </div>
 
-        <h3 className="text-2xl sm:text-3xl font-extrabold text-[#081426] font-display">
+        <h3 className="text-2xl sm:text-3xl font-extrabold text-[#050608] font-display">
           Thank You, {formData.fullName}!
         </h3>
 
@@ -183,7 +183,7 @@ FRYTBOX Worldwide Logistics (www.frytbox.com)`;
                 Send Quotation via Email to Our Commercial Desk
               </h4>
               <p className="text-xs text-blue-900/80 mt-1">
-                Your email client was opened with the pre-composed quotation addressed to <span className="font-mono font-bold text-gray-900">vijayvenkatesh841@gmail.com</span>. If your mail app did not open automatically, click one of the options below to send:
+                Your email client was opened with the pre-composed quotation addressed to <span className="font-mono font-bold text-gray-900">vijayvenkatesh841@gmail.com</span>. If your email client did not open automatically, select one of the options below to send your request:
               </p>
             </div>
           </div>
@@ -255,7 +255,7 @@ FRYTBOX Worldwide Logistics (www.frytbox.com)`;
   return (
     <div className="bg-white rounded-2xl shadow-xl border border-gray-200 overflow-hidden">
       {/* Step Progress Indicator */}
-      <div className="bg-[#0B192C] px-6 py-5 border-b border-slate-800 text-white">
+      <div className="bg-frytbox-gradient px-6 py-5 border-b border-white/15 text-white">
         <div className="flex items-center justify-between max-w-lg mx-auto">
           {[
             { num: 1, title: 'Route & Mode' },
@@ -493,7 +493,7 @@ FRYTBOX Worldwide Logistics (www.frytbox.com)`;
                   name="specialRequirements"
                   value={formData.specialRequirements}
                   onChange={handleChange}
-                  placeholder="e.g. Cold-chain +2 to +8°C, Dangerous goods (DG), Tailgate required"
+                  placeholder="e.g. Cold-chain +2°C to +8°C, Dangerous Goods (DG), Tailgate required"
                   className="w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-xl text-xs text-gray-900"
                 />
               </div>
@@ -589,7 +589,7 @@ FRYTBOX Worldwide Logistics (www.frytbox.com)`;
             <div className="p-3.5 bg-gray-50 rounded-xl border border-gray-200 text-xs text-gray-600 flex items-center space-x-2">
               <ShieldCheck className="h-4 w-4 text-[#2563EB] shrink-0" />
               <span>
-                Your commercial shipment parameters are protected under NDA protocols.
+                Your commercial shipment parameters are protected under strict NDA protocols.
               </span>
             </div>
 

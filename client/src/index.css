@@ -3,8 +3,12 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    overflow-x: clip;
+  }
+
   body {
-    @apply bg-[#FFFFFF] text-[#0F172A] antialiased overflow-x-hidden;
+    @apply bg-[#FFFFFF] text-[#081226] antialiased overflow-x-clip;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 
@@ -13,15 +17,143 @@
   }
 }
 
-/* Custom Scrollbar in Professional Blue */
+@layer utilities {
+  /* Deep Midnight-to-Blue Corporate Gradient Theme */
+  .bg-frytbox-gradient {
+    background: linear-gradient(135deg, #060D1F 0%, #0C214E 50%, #17408B 100%);
+  }
+
+  .bg-frytbox-gradient-vertical {
+    background: linear-gradient(180deg, #060E22 0%, #0B1F48 52%, #13367A 100%);
+  }
+
+  .bg-frytbox-card {
+    background: linear-gradient(155deg, rgba(16, 40, 88, 0.78) 0%, rgba(10, 24, 56, 0.90) 55%, rgba(6, 13, 31, 0.95) 100%);
+  }
+
+  /* Mirror-glass navbar surfaces in Midnight-Blue Gradient */
+  .glass-nav-dark {
+    background: linear-gradient(
+      135deg,
+      rgba(6, 13, 31, 0.78) 0%,
+      rgba(12, 33, 78, 0.72) 55%,
+      rgba(23, 64, 139, 0.72) 100%
+    );
+    backdrop-filter: blur(20px) saturate(165%);
+    -webkit-backdrop-filter: blur(20px) saturate(165%);
+    box-shadow:
+      0 10px 32px rgba(6, 13, 31, 0.42),
+      inset 0 1px 0 rgba(255, 255, 255, 0.16),
+      inset 0 -1px 0 rgba(56, 189, 248, 0.14);
+  }
+
+  .glass-nav-light {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.92) 0%,
+      rgba(239, 246, 255, 0.88) 50%,
+      rgba(255, 255, 255, 0.92) 100%
+    );
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    box-shadow:
+      0 10px 30px rgba(6, 13, 31, 0.10),
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      inset 0 -1px 0 rgba(37, 99, 235, 0.12);
+  }
+
+  .glass-dropdown {
+    background: linear-gradient(
+      145deg,
+      rgba(7, 16, 38, 0.96) 0%,
+      rgba(12, 31, 72, 0.96) 55%,
+      rgba(18, 47, 105, 0.96) 100%
+    );
+    backdrop-filter: blur(26px) saturate(170%);
+    -webkit-backdrop-filter: blur(26px) saturate(170%);
+    box-shadow:
+      0 26px 60px rgba(6, 13, 31, 0.58),
+      0 0 0 1px rgba(59, 130, 246, 0.28),
+      inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .glass-mobile-drawer {
+    background: linear-gradient(
+      165deg,
+      rgba(6, 13, 31, 0.96) 0%,
+      rgba(11, 29, 69, 0.95) 55%,
+      rgba(20, 55, 124, 0.94) 100%
+    );
+    backdrop-filter: blur(26px) saturate(170%);
+    -webkit-backdrop-filter: blur(26px) saturate(170%);
+    box-shadow:
+      0 24px 60px rgba(6, 13, 31, 0.62),
+      inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+
+  .glass-mobile-card {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.07) 0%,
+      rgba(37, 99, 235, 0.08) 100%
+    );
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  /* Professional card hover elevation & blue ambient glow */
+  .card-hover-pro {
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.32s ease;
+  }
+
+  .card-hover-pro:hover {
+    transform: translateY(-6px);
+    box-shadow:
+      0 22px 44px -14px rgba(12, 33, 78, 0.28),
+      0 0 0 1px rgba(37, 99, 235, 0.34);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out forwards;
+}
+
+/* Custom Scrollbar in Midnight-to-Blue Gradient */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #F1F5F9;
+  background: #060D1F;
 }
 ::-webkit-scrollbar-thumb {
-  background: #94A3B8;
+  background: #17408B;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
